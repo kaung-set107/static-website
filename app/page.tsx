@@ -1,7 +1,5 @@
-import CourseCard from "@/components/features/CoursesCardList";
 import HeroSection from "@/components/features/HeroSection";
 import { courses } from "../lib/data";
-import Image from "next/image";
 import React from "react";
 import CoursesCardList from "@/components/features/CoursesCardList";
 import AboutUs from "@/components/features/AboutUs";

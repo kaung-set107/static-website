@@ -79,7 +79,7 @@ const AboutUs = () => {
           </h3>
           <p className="mt-4 text-lg text-gray-600 dark:text-gray-400">
             We are dedicated to providing affordable, high-quality education
-            that prepares you for tomorrow's challenges.
+            that prepares you for tomorrow challenges.
           </p>
         </motion.div>
 

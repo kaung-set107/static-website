@@ -1,7 +1,5 @@
 "use client";
 import { motion } from "framer-motion";
-import Image from "next/image";
-import Img2 from "../../public/img2.gif";
 import { useTheme } from "next-themes";
 
 export default function HeroSection() {
